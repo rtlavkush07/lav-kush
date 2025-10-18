@@ -1,0 +1,843 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>rtlavkush</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Custom Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      /* Using a custom font and some base styling */
+      body {
+        font-family: "Inter", sans-serif;
+        background-color: #111827; /* bg-gray-900 */
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+      }
+      /* Style for the typing caret */
+      .type-caret {
+        animation: blink 1s infinite;
+      }
+      @keyframes blink {
+        0%,
+        100% {
+          opacity: 1;
+        }
+        50% {
+          opacity: 0;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Header Section -->
+    <header
+      id="header"
+      class="bg-gray-900/30 backdrop-blur-sm fixed top-0 left-0 right-0 z-50 transition-all duration-300"
+    >
+      <div
+        class="container mx-auto px-6 py-4 flex justify-between items-center"
+      >
+        <a
+          href="#"
+          class="text-2xl font-bold text-white transition-colors duration-300 hover:text-blue-400"
+        >
+          Lav Kumar
+          <!-- <span class="text-blue-500">.</span> -->
+        </a>
+        <nav class="hidden md:flex space-x-8">
+          <a
+            href="#about"
+            class="text-gray-300 hover:text-blue-400 transition-colors duration-300 font-medium"
+            >About</a
+          >
+          <a
+            href="#experience"
+            class="text-gray-300 hover:text-blue-400 transition-colors duration-300 font-medium"
+            >Experiences</a
+          >
+          <a
+            href="#projects"
+            class="text-gray-300 hover:text-blue-400 transition-colors duration-300 font-medium"
+            >Projects</a
+          >
+          <a
+            href="#contact"
+            class="text-gray-300 hover:text-blue-400 transition-colors duration-300 font-medium"
+            >Contact</a
+          >
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <!-- Hero Section -->
+      <section
+        id="hero"
+        class="min-h-screen flex items-center bg-gray-900 relative"
+      >
+        <div class="absolute inset-0 bg-black opacity-30"></div>
+        <!-- Animated background -->
+        <div class="absolute inset-0 z-0 overflow-hidden">
+          <div class="absolute h-full w-full bg-gray-900">
+            <div
+              class="absolute bottom-0 left-[-20%] right-[-20%] top-[-10%] h-[500px] w-[500px] rounded-full bg-[radial-gradient(circle_farthest-side,rgba(255,0,182,.15),rgba(255,255,255,0))]"
+            ></div>
+            <div
+              class="absolute bottom-0 right-[-20%] top-[-10%] h-[500px] w-[500px] rounded-full bg-[radial-gradient(circle_farthest-side,rgba(255,0,182,.15),rgba(255,255,255,0))]"
+            ></div>
+          </div>
+        </div>
+
+        <div class="container mx-auto px-6 text-center z-10">
+          <h2 class="text-2xl md:text-3xl text-gray-300 mb-4 font-light">
+            Hi, I'm Lav Kumar. I am a...
+          </h2>
+          <h1
+            class="text-4xl md:text-6xl font-extrabold text-white leading-tight"
+          >
+            <span class="text-blue-500" id="animated-text"></span
+            ><span class="type-caret">|</span>
+          </h1>
+          <p class="max-w-3xl mx-auto mt-6 text-lg text-gray-400">
+            <!-- I craft beautiful and functional web experiences. Let's build something amazing together. -->
+            I’m a Software Engineer who loves turning complex problems into
+            simple, elegant solutions.
+          </p>
+          <div class="mt-10 flex justify-center space-x-4">
+            <a
+              href="#projects"
+              class="bg-blue-600 text-white font-semibold py-3 px-8 rounded-lg transition-all duration-300 hover:bg-blue-700 hover:shadow-lg hover:scale-105"
+            >
+              Projects
+            </a>
+            <a
+              href="https://drive.google.com/file/d/1JLwbo-SgbJ9ySvvvqB1LbCUOj9gfKolz/view?usp=sharing"
+              class="bg-gray-700/50 text-white font-semibold py-3 px-8 rounded-lg transition-all duration-300 hover:bg-gray-600/50 hover:shadow-lg hover:scale-105"
+            >
+              My Resume/CV
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- About Section -->
+      <section id="about" class="py-20 bg-gray-900">
+        <div class="container mx-auto px-6">
+          <h2 class="text-4xl font-bold text-center text-white mb-12">
+            About Me
+          </h2>
+          <div class="flex flex-col md:flex-row items-center gap-12">
+            <div class="md:w-1/3">
+              <div
+                class="w-64 h-64 md:w-80 md:h-80 mx-auto rounded-full overflow-hidden shadow-2xl border-4 border-blue-500/50"
+              >
+                <img
+                  src="profile.jpg"
+                  alt="Portrait of Lav Kumar"
+                  class="w-full h-full object-cover"
+                />
+              </div>
+            </div>
+            <div
+              class="md:w-2/3 text-lg text-gray-300 text-center md:text-left"
+            >
+              <p class="mb-6">
+                I’m a software engineer, passionate about problem-solving and
+                full-stack web development. I enjoy building modern, responsive
+                web applications that focus on great user experience and
+                performance. I’m always eager to learn new technologies and take
+                on challenging problems.
+              </p>
+              <p>
+                I enjoy building both front-end and back-end systems, turning
+                complex ideas into simple and effective designs.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Experience Section -->
+      <section id="experience" class="py-20 bg-gray-800">
+        <div class="container mx-auto px-6">
+          <h2 class="text-4xl font-bold text-center text-white mb-16">
+            Career Journey
+          </h2>
+          <div class="relative max-w-3xl mx-auto">
+            <!-- Vertical line -->
+            <div
+              class="absolute left-3 md:left-1/2 md:-translate-x-1/2 h-full w-1 bg-gray-700 rounded"
+            ></div>
+
+            <!-- Experience Item 1 (Right Side) -->
+            <div class="mb-12 relative md:flex md:justify-end">
+              <!-- Dot -->
+              <div
+                class="absolute w-6 h-6 bg-gray-800 rounded-full left-0 md:left-1/2 md:-translate-x-1/2 border-[3px] border-blue-500"
+              ></div>
+              <!-- Content -->
+              <div class="ml-12 md:ml-0 md:w-1/2 md:pl-10">
+                <div
+                  class="p-6 bg-gray-900 rounded-lg shadow-xl border border-gray-700 transform transition-transform duration-500 hover:scale-105"
+                >
+                  <!-- <p class="text-blue-400 font-semibold mb-1">
+                    Aug 2023 - Present
+                  </p> -->
+                  <h3 class="text-xl font-bold text-white mb-2">
+                   
+                     Master of Computer Applications (MCA)
+                  </h3>
+                  <h3 class="text-l text-white mb-2">
+                    NIT ALLAHABAD
+                  </h3>
+                  <!-- <p class="text-gray-400">  <span style="color: white;  text-decoration: underline;">
+    What I Learning:
+  </span>
+<br>
+• Built a strong foundation in Data Structures and Algorithms (DSA).<br>
+  • Gained understanding of core subjects like OOPS, DBMS, OS, and Computer Networks.<br>
+  • Worked on web development projects using MERN Stack <br>
+</p> -->
+                </div>
+              </div>
+            </div>
+
+            <!-- Experience Item 2 (Left Side) -->
+            <div class="mb-12 relative md:flex md:justify-start">
+              <!-- Dot -->
+              <div
+                class="absolute w-6 h-6 bg-gray-800 rounded-full left-0 md:left-1/2 md:-translate-x-1/2 border-[3px] border-blue-500"
+              ></div>
+              <!-- Content -->
+              <div class="ml-12 md:ml-0 md:w-1/2 md:pr-10">
+                <div
+                  class="p-6 bg-gray-900 rounded-lg shadow-xl border border-gray-700 transform transition-transform duration-500 hover:scale-105"
+                >
+                  <!-- <p class="text-blue-400 font-semibold mb-1">
+                    Jun 2019 - Aug 2023
+                  </p> -->
+                  <h3 class="text-xl font-bold text-white mb-2">
+                   
+                     Bachelor of Computer Applications (BCA)
+                  </h3>
+
+                  <h3 class="text-l text-white mb-2">
+                    Magadh University Bodh Gaya, Bihar
+                  </h3>
+                  <!-- <p class="text-gray-400">  <span style="color: white;  text-decoration: underline;">
+                   What I Learn:
+                    </span>
+                    <br>
+                     • Learned the fundamentals of Computer Applications and Programming in C.<br>
+                    • Gained understanding of core subjects like Operating Systems (OS) and Database Management Systems (DBMS).<br>
+                    • Worked on web development projects using HTML, CSS, JavaScript .<br>
+                       </p> -->
+                </div>
+              </div>
+            </div>
+
+ <!-- Experience Item 3 (Right Side) -->
+            <div class="mb-12 relative md:flex md:justify-end">
+              <!-- Dot -->
+              <div
+                class="absolute w-6 h-6 bg-gray-800 rounded-full left-0 md:left-1/2 md:-translate-x-1/2 border-[3px] border-blue-500"
+              ></div>
+              <!-- Content -->
+              <div class="ml-12 md:ml-0 md:w-1/2 md:pl-10">
+                <div
+                  class="p-6 bg-gray-900 rounded-lg shadow-xl border border-gray-700 transform transition-transform duration-500 hover:scale-105"
+                >
+                  <!-- <p class="text-blue-400 font-semibold mb-1">
+                    Aug 2023 - Present
+                  </p> -->
+                  <h3 class="text-xl font-bold text-white mb-2">
+                   
+                    Intermediate (12th)
+                  </h3>
+                  <h3 class="text-l text-white mb-2">
+                    Anugrah Inter College, Aurangabad, Bihar
+                  </h3>
+                  
+                </div>
+              </div>
+            </div>
+            
+ <!-- Experience Item 4 (Left Side) -->
+            <div class="mb-12 relative md:flex md:justify-start">
+              <!-- Dot -->
+              <div
+                class="absolute w-6 h-6 bg-gray-800 rounded-full left-0 md:left-1/2 md:-translate-x-1/2 border-[3px] border-blue-500"
+              ></div>
+              <!-- Content -->
+              <div class="ml-12 md:ml-0 md:w-1/2 md:pr-10">
+                <div
+                  class="p-6 bg-gray-900 rounded-lg shadow-xl border border-gray-700 transform transition-transform duration-500 hover:scale-105"
+                >
+                  <!-- <p class="text-blue-400 font-semibold mb-1">
+                    Jun 2019 - Aug 2023
+                  </p> -->
+                  <h3 class="text-xl font-bold text-white mb-2">
+                   Matric (10th)
+                  </h3>
+
+                  <h3 class="text-l text-white mb-2">
+                 R.J. High School Deo, Aurangabad, Bihar
+                  </h3>
+                  <!-- <p class="text-gray-400">  <span style="color: white;  text-decoration: underline;">
+                   What I Learn:
+                    </span>
+                    <br>
+                     • Learned the fundamentals of Computer Applications and Programming in C.<br>
+                    • Gained understanding of core subjects like Operating Systems (OS) and Database Management Systems (DBMS).<br>
+                    • Worked on web development projects using HTML, CSS, JavaScript .<br>
+                       </p> -->
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- Projects Section -->
+      <section id="projects" class="py-20 bg-gray-900">
+        <div class="container mx-auto px-6">
+          <h2 class="text-4xl font-bold text-center text-white mb-12">
+            Projects
+          </h2>
+          <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <!-- Project 1 -->
+            <div
+              class="bg-gray-800 rounded-lg overflow-hidden shadow-xl transform transition-all duration-300 hover:-translate-y-2 group"
+            >
+              <div class="p-6 flex flex-col h-full">
+                <h3 class="text-2xl font-bold text-white mb-2">
+                 Aura Tracker (Gamify the study)
+                </h3>
+                <p class="text-gray-400 flex-grow">
+                  Developed a gamified platform for students to track assignments and earn rewards.
+ Implemented role-based dashboards and leaderboards for engagement.
+                </p>
+                <div class="mt-4 mb-5 flex flex-wrap gap-2">
+                  <span
+                    class="bg-blue-900/50 text-blue-300 text-sm font-medium px-2.5 py-1 rounded-full"
+                    >React</span
+                  >
+                  <span
+                    class="bg-blue-900/50 text-blue-300 text-sm font-medium px-2.5 py-1 rounded-full"
+                    >Node.js</span
+                  >
+                  <span
+                    class="bg-blue-900/50 text-blue-300 text-sm font-medium px-2.5 py-1 rounded-full"
+                    >MongoDB</span
+                  >
+                  <span
+                    class="bg-blue-900/50 text-blue-300 text-sm font-medium px-2.5 py-1 rounded-full"
+                    >Exoress.js</span
+                  >
+                   <span
+                    class="bg-blue-900/50 text-blue-300 text-sm font-medium px-2.5 py-1 rounded-full"
+                    >JWT</span
+                  >
+                   <span
+                    class="bg-blue-900/50 text-blue-300 text-sm font-medium px-2.5 py-1 rounded-full"
+                    >Axios</span
+                  >
+                   <span
+                    class="bg-blue-900/50 text-blue-300 text-sm font-medium px-2.5 py-1 rounded-full"
+                    >tailwindcss</span
+                  >
+                </div>
+                <div class="mt-auto flex justify-end space-x-4">
+                  <a
+                    href="https://github.com/rtlavkush07/Aura-Tracker-Student-study-management-app-"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="text-gray-400 transition-colors duration-300 hover:text-blue-400"
+                  >
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="24"
+                      height="24"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <path
+                        d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6.1 0-1.3-.5-2.4-1.2-3.2.1-.3.5-1.5-.1-3.2 0 0-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1c-.6 1.7-.2 2.9-.1 3.2-.7.8-1.2 1.9-1.2 3.2 0 4.6 2.7 5.8 5.5 6.1-.6.5-.9 1.2-.9 2.2v3.5"
+                      ></path>
+                    </svg>
+                  </a>
+                  <a
+                    href="https://github.com/rtlavkush07/Aura-Tracker-Student-study-management-app-"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="text-gray-400 transition-colors duration-300 hover:text-blue-400"
+                  >
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="20"
+                      height="20"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <path
+                        d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"
+                      ></path>
+                      <polyline points="15 3 21 3 21 9"></polyline>
+                      <line x1="10" y1="14" x2="21" y2="3"></line>
+                    </svg>
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Project 2 -->
+            <div
+              class="bg-gray-800 rounded-lg overflow-hidden shadow-xl transform transition-all duration-300 hover:-translate-y-2 group"
+            >
+              <div class="p-6 flex flex-col h-full">
+                <h3 class="text-2xl font-bold text-white mb-2">
+                  ChatWaves (Real-time chat app)
+                </h3>
+                <p class="text-gray-400 flex-grow">
+                  Built a MERN-based chat app with one-on-one messaging and real-time updates.
+ Enabled secure login, instant delivery, and notifications.
+                </p>
+                <div class="mt-4 mb-5 flex flex-wrap gap-2">
+                   <span
+                    class="bg-blue-900/50 text-blue-300 text-sm font-medium px-2.5 py-1 rounded-full"
+                    >Websocket</span
+                  >
+                 <span
+                    class="bg-blue-900/50 text-blue-300 text-sm font-medium px-2.5 py-1 rounded-full"
+                    >React</span
+                  >
+                  <span
+                    class="bg-blue-900/50 text-blue-300 text-sm font-medium px-2.5 py-1 rounded-full"
+                    >Node.js</span
+                  >
+                  <span
+                    class="bg-blue-900/50 text-blue-300 text-sm font-medium px-2.5 py-1 rounded-full"
+                    >MongoDB</span
+                  >
+                  <span
+                    class="bg-blue-900/50 text-blue-300 text-sm font-medium px-2.5 py-1 rounded-full"
+                    >Express.js</span
+                  >
+                   <span
+                    class="bg-blue-900/50 text-blue-300 text-sm font-medium px-2.5 py-1 rounded-full"
+                    >JWT</span
+                  >
+                   <span
+                    class="bg-blue-900/50 text-blue-300 text-sm font-medium px-2.5 py-1 rounded-full"
+                    >Axios</span
+                  >
+                   <span
+                    class="bg-blue-900/50 text-blue-300 text-sm font-medium px-2.5 py-1 rounded-full"
+                    >tailwindcss</span
+                  >
+                </div>
+                <div class="mt-auto flex justify-end space-x-4">
+                  <a
+                    href="https://github.com/rtlavkush07/ChatWaves-Real-time-chat-app-"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="text-gray-400 transition-colors duration-300 hover:text-blue-400"
+                  >
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="24"
+                      height="24"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <path
+                        d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6.1 0-1.3-.5-2.4-1.2-3.2.1-.3.5-1.5-.1-3.2 0 0-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1c-.6 1.7-.2 2.9-.1 3.2-.7.8-1.2 1.9-1.2 3.2 0 4.6 2.7 5.8 5.5 6.1-.6.5-.9 1.2-.9 2.2v3.5"
+                      ></path>
+                    </svg>
+                  </a>
+                  <a
+                    href="https://github.com/rtlavkush07/ChatWaves-Real-time-chat-app-"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="text-gray-400 transition-colors duration-300 hover:text-blue-400"
+                  >
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="20"
+                      height="20"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <path
+                        d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"
+                      ></path>
+                      <polyline points="15 3 21 3 21 9"></polyline>
+                      <line x1="10" y1="14" x2="21" y2="3"></line>
+                    </svg>
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Project 3 -->
+            <div
+              class="bg-gray-800 rounded-lg overflow-hidden shadow-xl transform transition-all duration-300 hover:-translate-y-2 group"
+            >
+              <div class="p-6 flex flex-col h-full">
+                <h3 class="text-2xl font-bold text-white mb-2">
+                 Spend-Smartly (Expense Tracker)
+                </h3>
+                <p class="text-gray-400 flex-grow">
+                  Built a responsive expense tracker with add/edit/delete and budget alerts.
+ Used Context API + LocalStorage for state persistence and insights.
+                </p>
+                <div class="mt-4 mb-5 flex flex-wrap gap-2">
+                  
+                  <span
+                    class="bg-blue-900/50 text-blue-300 text-sm font-medium px-2.5 py-1 rounded-full"
+                    >HTML</span
+                  >
+                  <span
+                    class="bg-blue-900/50 text-blue-300 text-sm font-medium px-2.5 py-1 rounded-full"
+                    >CSS</span
+                  >
+                  <span
+                    class="bg-blue-900/50 text-blue-300 text-sm font-medium px-2.5 py-1 rounded-full"
+                    >JavaScript</span
+                  >
+                   <span
+                    class="bg-blue-900/50 text-blue-300 text-sm font-medium px-2.5 py-1 rounded-full"
+                    >LocalStorage</span
+                  >
+                </div>
+                <div class="mt-auto flex justify-end space-x-4">
+                  <a
+                    href="https://github.com/rtlavkush07/Smart-Expense-Tracker"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="text-gray-400 transition-colors duration-300 hover:text-blue-400"
+                  >
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="24"
+                      height="24"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <path
+                        d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6.1 0-1.3-.5-2.4-1.2-3.2.1-.3.5-1.5-.1-3.2 0 0-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1c-.6 1.7-.2 2.9-.1 3.2-.7.8-1.2 1.9-1.2 3.2 0 4.6 2.7 5.8 5.5 6.1-.6.5-.9 1.2-.9 2.2v3.5"
+                      ></path>
+                    </svg>
+                  </a>
+                  <a
+                    href="https://github.com/rtlavkush07/Smart-Expense-Tracker"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="text-gray-400 transition-colors duration-300 hover:text-blue-400"
+                  >
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="20"
+                      height="20"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <path
+                        d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"
+                      ></path>
+                      <polyline points="15 3 21 3 21 9"></polyline>
+                      <line x1="10" y1="14" x2="21" y2="3"></line>
+                    </svg>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Skills Section -->
+      <section id="skills" class="py-20 bg-gray-800">
+        <div class="container mx-auto px-6">
+          <h2 class="text-4xl font-bold text-center text-white mb-12">
+            Technical Skills
+          </h2>
+          <div class="flex flex-wrap justify-center gap-4">
+            <div
+              class="bg-gray-700 text-white py-2 px-5 rounded-lg text-lg transition-all duration-300 hover:bg-blue-600 hover:scale-105 cursor-pointer"
+            >
+              Data Structures & Algorithms
+            </div>
+            <div
+              class="bg-gray-700 text-white py-2 px-5 rounded-lg text-lg transition-all duration-300 hover:bg-blue-600 hover:scale-105 cursor-pointer"
+            >
+              JavaScript
+            </div>
+            <div
+              class="bg-gray-700 text-white py-2 px-5 rounded-lg text-lg transition-all duration-300 hover:bg-blue-600 hover:scale-105 cursor-pointer"
+            >
+              React
+            </div>
+            <div
+              class="bg-gray-700 text-white py-2 px-5 rounded-lg text-lg transition-all duration-300 hover:bg-blue-600 hover:scale-105 cursor-pointer"
+            >
+              Node.js
+            </div>
+            <div
+              class="bg-gray-700 text-white py-2 px-5 rounded-lg text-lg transition-all duration-300 hover:bg-blue-600 hover:scale-105 cursor-pointer"
+            >
+              Express.js
+            </div>
+            <div
+              class="bg-gray-700 text-white py-2 px-5 rounded-lg text-lg transition-all duration-300 hover:bg-blue-600 hover:scale-105 cursor-pointer"
+            >
+              HTML & CSS
+            </div>
+            <div
+              class="bg-gray-700 text-white py-2 px-5 rounded-lg text-lg transition-all duration-300 hover:bg-blue-600 hover:scale-105 cursor-pointer"
+            >
+              Tailwind CSS
+            </div>
+            <div
+              class="bg-gray-700 text-white py-2 px-5 rounded-lg text-lg transition-all duration-300 hover:bg-blue-600 hover:scale-105 cursor-pointer"
+            >
+              SQL
+            </div>
+            <div
+              class="bg-gray-700 text-white py-2 px-5 rounded-lg text-lg transition-all duration-300 hover:bg-blue-600 hover:scale-105 cursor-pointer"
+            >
+              Git & GitHub
+            </div>
+            <div
+              class="bg-gray-700 text-white py-2 px-5 rounded-lg text-lg transition-all duration-300 hover:bg-blue-600 hover:scale-105 cursor-pointer"
+            >
+              C/C++
+            </div>
+            <div
+              class="bg-gray-700 text-white py-2 px-5 rounded-lg text-lg transition-all duration-300 hover:bg-blue-600 hover:scale-105 cursor-pointer"
+            >
+              MongoDB
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact Section -->
+      <section id="contact" class="py-20 bg-gray-900">
+        <div class="container mx-auto px-6 text-center">
+          <h2 class="text-4xl font-bold text-white mb-4">Let's Connect</h2>
+          <p class="text-gray-400 text-lg mb-8 max-w-2xl mx-auto">
+            I'm currently open to new opportunities and collaborations. Feel
+            free to reach out. Find My Resume/CV bellow.
+          </p>
+          <a
+            href="mailto:your.email@example.com"
+            class="inline-block bg-blue-600 text-white font-bold py-4 px-10 rounded-lg text-xl transition-all duration-300 hover:bg-blue-700 hover:scale-105"
+          >
+            Resume/CV
+          </a>
+          <div class="flex justify-center space-x-6 mt-12">
+            <a
+              href="https://github.com/rtlavkush07"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="text-gray-400 transition-transform duration-300 hover:text-blue-400 hover:scale-125"
+            >
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path
+                  d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6.1 0-1.3-.5-2.4-1.2-3.2.1-.3.5-1.5-.1-3.2 0 0-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1c-.6 1.7-.2 2.9-.1 3.2-.7.8-1.2 1.9-1.2 3.2 0 4.6 2.7 5.8 5.5 6.1-.6.5-.9 1.2-.9 2.2v3.5"
+                ></path>
+              </svg>
+            </a>
+            <a
+              href="https://www.linkedin.com/in/lav-kumar-nit/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="text-gray-400 transition-transform duration-300 hover:text-blue-400 hover:scale-125"
+            >
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path
+                  d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"
+                ></path>
+                <rect x="2" y="9" width="4" height="12"></rect>
+                <circle cx="4" cy="4" r="2"></circle>
+              </svg>
+            </a>
+            <a
+              href="mailto:lavkumarnimcet2023@gmail.com"
+              class="text-gray-400 transition-transform duration-300 hover:text-blue-400 hover:scale-125"
+            >
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path
+                  d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"
+                ></path>
+                <polyline points="22,6 12,13 2,6"></polyline>
+              </svg>
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer Section -->
+    <footer class="bg-gray-800 py-6">
+      <div class="container mx-auto px-6 text-center text-gray-500">
+        <p>Thank You For Your Time<span class="text-red-500">&hearts;</span></p>
+      </div>
+    </footer>
+
+    <!-- Scroll to top button -->
+    <button
+      id="scrollTopBtn"
+      class="hidden fixed bottom-8 right-8 bg-blue-600 text-white p-3 rounded-full shadow-lg transition-all duration-300 hover:bg-blue-700 hover:scale-110 focus:outline-none z-50"
+      aria-label="Scroll to top"
+    >
+      <svg
+        xmlns="http://www.w3.org/2000/svg"
+        width="24"
+        height="24"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="2"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+      >
+        <path d="M12 19V5M5 12l7-7 7 7" />
+      </svg>
+    </button>
+
+    <!-- Page JavaScript -->
+    <script>
+      document.addEventListener("DOMContentLoaded", function () {
+        // --- Mock Data ---
+        const portfolioData = {
+          roles: [
+            "Software Engineer",
+            "Full-Stack Developer",
+            "React Specialist",
+            "UI/UX Enthusiast",
+          ],
+        };
+
+        // --- Animated Text Logic ---
+        const animatedTextEl = document.getElementById("animated-text");
+        let roleIndex = 0;
+        let charIndex = 0;
+        let isDeleting = false;
+
+        function type() {
+          const currentRole = portfolioData.roles[roleIndex];
+          if (isDeleting) {
+            animatedTextEl.textContent = currentRole.substring(
+              0,
+              charIndex - 1
+            );
+            charIndex--;
+            if (charIndex === 0) {
+              isDeleting = false;
+              roleIndex = (roleIndex + 1) % portfolioData.roles.length;
+            }
+          } else {
+            animatedTextEl.textContent = currentRole.substring(
+              0,
+              charIndex + 1
+            );
+            charIndex++;
+            if (charIndex === currentRole.length) {
+              isDeleting = true;
+              // Pause at end of word
+              setTimeout(type, 2000);
+              return;
+            }
+          }
+          setTimeout(type, isDeleting ? 75 : 150);
+        }
+        type();
+
+        // --- Scroll to Top Button Logic ---
+        const scrollTopBtn = document.getElementById("scrollTopBtn");
+        window.onscroll = function () {
+          if (
+            document.body.scrollTop > 400 ||
+            document.documentElement.scrollTop > 400
+          ) {
+            scrollTopBtn.style.display = "block";
+          } else {
+            scrollTopBtn.style.display = "none";
+          }
+        };
+        scrollTopBtn.addEventListener("click", function () {
+          window.scrollTo({ top: 0, behavior: "smooth" });
+        });
+
+        // --- Set Current Year in Footer ---
+        document.getElementById("current-year").textContent =
+          new Date().getFullYear();
+      });
+    </script>
+  </body>
+</html>
